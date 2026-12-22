@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  "schedules": {
+    // Har kuni 04:00 UTC = 09:00 Toshkent — pishgan omonatlarni eslatish
+    "maturity":    { "task": "maturity",    "cron": "0 4 * * *" },
+    // Har 6 soatda — admin'ga kutilayotgan xarid so'rovlarini eslatish
+    "orderRemind": { "task": "orderRemind", "cron": "0 */6 * * *" }
+  }
+}

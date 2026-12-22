@@ -1,0 +1,14 @@
+{
+  "name": "lolabank",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "npm run build && tgcloud push",
+    "push": "tgcloud push",
+    "migrate": "tgcloud migrate",
+    "status": "tgcloud status"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
+  }
+}
